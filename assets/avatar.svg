@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 500" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="30" y1="15" x2="395" y2="500" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#282447"/>
+      <stop offset="1" stop-color="#10121f"/>
+    </linearGradient>
+    <linearGradient id="shirt" x1="210" y1="312" x2="211" y2="516" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#33334F"/>
+      <stop offset="1" stop-color="#191A2A"/>
+    </linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" stroke="#AAA1EB" stroke-opacity=".14"/>
+    </pattern>
+  </defs>
+  <path fill="url(#bg)" d="M0 0h420v500H0z"/>
+  <path fill="url(#grid)" d="M0 0h420v500H0z"/>
+  <circle cx="210" cy="175" r="115" fill="#A78BFA" fill-opacity=".12"/>
+  <path d="M54 500c10-85 67-143 156-143s146 58 156 143H54Z" fill="url(#shirt)" stroke="#8178AD" stroke-opacity=".65" stroke-width="2"/>
+  <path d="M160 345c7 25 25 44 50 44s43-19 50-44l-5-26h-90l-5 26Z" fill="#A86F4E"/>
+  <path d="M127 173c0-63 35-102 84-102 57 0 86 41 86 105v47c0 65-42 107-87 107-46 0-83-43-83-107v-50Z" fill="#C48B66"/>
+  <path d="M125 190c-12-85 26-138 94-138 57 0 96 40 91 112-19-7-38-25-48-45-24 23-76 39-137 35v36Z" fill="#292923"/>
+  <path d="M134 174c18-4 35-10 49-18" stroke="#292923" stroke-width="20" stroke-linecap="round"/>
+  <path d="M285 187c13 7 19 18 17 31" stroke="#292923" stroke-width="17" stroke-linecap="round"/>
+  <path d="M166 204h28M226 204h28" stroke="#47382F" stroke-width="4" stroke-linecap="round"/>
+  <path d="M194 204h32" stroke="#6D5948" stroke-width="2"/>
+  <path d="M210 213l-7 36h15" stroke="#9D654B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M190 276c12 10 29 10 41 0" stroke="#754B3E" stroke-width="3" stroke-linecap="round"/>
+  <path d="M177 361l33 43 33-43" stroke="#74E6DE" stroke-opacity=".8" stroke-width="2"/>
+  <path d="m210 404 24 96h-48l24-96Z" fill="#20271D"/>
+  <path d="M36 444h70M314 444h70" stroke="#74E6DE" stroke-opacity=".42"/>
+  <circle cx="40" cy="444" r="3" fill="#74E6DE"/>
+  <circle cx="380" cy="444" r="3" fill="#74E6DE"/>
+  <text x="24" y="34" fill="#74E6DE" font-family="monospace" font-size="12" letter-spacing="2">ANTR1K / AVATAR</text>
+</svg>
